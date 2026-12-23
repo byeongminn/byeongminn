@@ -1,46 +1,56 @@
-<!--
-**byeongminn/byeongminn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 전병민
 
-Here are some ideas to get you started:
+### About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<div align="center">
-  <h3>👋 I'M JEON</h3>
-  <h4>사용자 경험을 개선하고 성능 최적화에 집중하는 프론트엔드 개발자 전병민입니다.</h4>
-</div>
-<br />
-<div align="center">
-  <h3>🛠 Technical Skills</h3>
-  <img src="https://img.shields.io/badge/Html5-E34F26?style=for-the-badge&logo=HTML5&logoColor=white" height=20>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white" height=20>
-  <img src="https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=Javascript&logoColor=black" height=20>
-  <img src="https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=Typescript&logoColor=white" height=20>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=Next.js&logoColor=ffffff" height=20/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white" height=20>
-  <br />
-  <img src="https://img.shields.io/badge/React_query-FF4154?style=for-the-badge&logo=reactquery&logoColor=ffffff" height=20/>
-  <img src="https://img.shields.io/badge/React_hook_form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=ffffff" height=20/>
-  <img src="https://img.shields.io/badge/styled components-DB7093?style=for-the-badge&logo=Styled-Components&logoColor=white" height=20>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=TailwindCSS&logoColor=ffffff" height=20/>
-  <br />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height=20/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white" height=20/>
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=white" height=20/>
-  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=Slack&logoColor=white" height=20/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=ffffff" height=20/>
-  <br />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=ffffff" height=20/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=Amazon-Web-Services&logoColor=ffffff" height=20/>
+2022년부터 프론트엔드 개발자로 일해 왔습니다. React · Next.js · TypeScript를 중심으로 탄소중립 건축물 플랫폼, 건물 에너지 시뮬레이터, 회원 · 기업 관리 서비스, 통합 예약 시스템, 디자인 시스템을 개발했습니다.
 
-  <h6>Learning</h6>
-  <img src="https://img.shields.io/badge/MSW-FF6A33?style=for-the-badge&logo=MockServiceWorker&logoColor=ffffff" height=20/>
-  <img src="https://img.shields.io/badge/Storybook-FF4685?style=for-the-badge&logo=Storybook&logoColor=ffffff" height=20/>
-</div>
+코드만 보고 짐작하기보다 네트워크 요청, 응답 헤더, 번들 결과로 실제 동작을 확인합니다. 문제가 생기면 임시로 막기보다 근본 원인을 찾아 해결하려고 합니다.
+
+### Interests
+
+- **성능** — 불필요한 요청을 줄이고, 변경된 데이터를 화면에 빠르게 반영하는 캐시 전략
+- **모니터링** — 배포 이후의 에러를 놓치지 않고, 원인까지 추적할 수 있는 환경
+- **아키텍처** — FSD, 권한 처리처럼 서비스가 커질수록 흩어지기 쉬운 코드의 구조
+
+### Stack
+
+<table>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <img alt="shadcn/ui" src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>State · Form</b></td>
+    <td>
+      <img alt="TanStack Query" src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+      <img alt="Zustand" src="https://img.shields.io/badge/Zustand-433E38?style=flat-square" />
+      <img alt="React Hook Form" src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infra</b></td>
+    <td>
+      <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" />
+      <img alt="Sentry" src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" />
+      <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Etc</b></td>
+    <td>
+      <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+      <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+      <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+### Contact
+
+byeongminn.dev@gmail.com
